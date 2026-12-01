@@ -1,7 +1,7 @@
 {
-    "corte_mes": "Octubre 2026",
-    "corte_fecha": "2026-10-01",
-    "ultima_actualizacion": "09/11/2026 03:31 PM",
+    "corte_mes": "Noviembre 2026",
+    "corte_fecha": "2026-11-01",
+    "ultima_actualizacion": "01/12/2026 11:22 AM",
     "meses_labels": [
         "Ene",
         "Feb",
@@ -12,7 +12,8 @@
         "Jul",
         "Ago",
         "Sep",
-        "Oct"
+        "Oct",
+        "Nov"
     ],
     "equipos": [
         {
@@ -25,7 +26,7 @@
             "fecha_inicio": "2022-08-17",
             "fecha_fin": "2027-08-16",
             "consumo_2026": 1.0,
-            "meses_ciclo": 2,
+            "meses_ciclo": 3,
             "ano_texto": "Año 5 de 5",
             "estado": "Normal",
             "regional": "MED",
@@ -39,6 +40,7 @@
                 72.6,
                 72.8,
                 72.9,
+                73.8,
                 73.8
             ]
         },
@@ -52,11 +54,12 @@
             "fecha_inicio": "2018-11-01",
             "fecha_fin": "2028-10-31",
             "consumo_2026": 0.0,
-            "meses_ciclo": 9,
-            "ano_texto": "Año 8 de 10",
+            "meses_ciclo": 1,
+            "ano_texto": "Año 9 de 10",
             "estado": "Inactivo",
             "regional": "BQL",
             "historial": [
+                860.1,
                 860.1,
                 860.1,
                 860.1,
@@ -78,8 +81,8 @@
             "anos_contrato": 7.0,
             "fecha_inicio": "2019-11-02",
             "fecha_fin": "2024-11-01",
-            "consumo_2026": 53.9,
-            "meses_ciclo": 9,
+            "consumo_2026": 121.8,
+            "meses_ciclo": 10,
             "ano_texto": "Año 7 de 7 (Vencido)",
             "estado": "Normal",
             "regional": "PEI",
@@ -93,7 +96,8 @@
                 615.7,
                 626.1,
                 626.1,
-                637.9
+                637.9,
+                705.8
             ]
         },
         {
@@ -106,13 +110,14 @@
             "fecha_inicio": "2021-12-22",
             "fecha_fin": "2026-12-21",
             "consumo_2026": 27.9,
-            "meses_ciclo": 9,
+            "meses_ciclo": 10,
             "ano_texto": "Año 5 de 5",
             "estado": "Normal",
             "regional": "BQL",
             "historial": [
                 269.2,
                 269.2,
+                297.1,
                 297.1,
                 297.1,
                 297.1,
@@ -132,8 +137,8 @@
             "anos_contrato": 10.0,
             "fecha_inicio": "2019-05-26",
             "fecha_fin": "2029-05-25",
-            "consumo_2026": 59.2,
-            "meses_ciclo": 5,
+            "consumo_2026": 63.1,
+            "meses_ciclo": 6,
             "ano_texto": "Año 8 de 10",
             "estado": "Normal",
             "regional": "MED",
@@ -147,7 +152,8 @@
                 3855.8,
                 3855.8,
                 3902.3,
-                3915.0
+                3915.0,
+                3918.9
             ]
         },
         {
@@ -159,10 +165,10 @@
             "anos_contrato": 5.0,
             "fecha_inicio": "2022-11-01",
             "fecha_fin": "2027-10-31",
-            "consumo_2026": 40.3,
-            "meses_ciclo": 9,
-            "ano_texto": "Año 4 de 5",
-            "estado": "Normal",
+            "consumo_2026": 0.0,
+            "meses_ciclo": 1,
+            "ano_texto": "Año 5 de 5",
+            "estado": "Inactivo",
             "regional": "BOG",
             "historial": [
                 121.3,
@@ -174,6 +180,7 @@
                 135.8,
                 150.5,
                 158.5,
+                161.6,
                 161.6
             ]
         },
@@ -186,8 +193,8 @@
             "anos_contrato": 5.0,
             "fecha_inicio": "2022-07-16",
             "fecha_fin": "2027-07-15",
-            "consumo_2026": 12.5,
-            "meses_ciclo": 3,
+            "consumo_2026": 13.9,
+            "meses_ciclo": 4,
             "ano_texto": "Año 5 de 5",
             "estado": "Normal",
             "regional": "BQL",
@@ -201,7 +208,8 @@
                 4846.8,
                 4847.2,
                 4858.5,
-                4859.3
+                4859.3,
+                4860.7
             ]
         },
         {
@@ -214,11 +222,12 @@
             "fecha_inicio": "2018-09-07",
             "fecha_fin": "2033-09-06",
             "consumo_2026": 0.0,
-            "meses_ciclo": 1,
+            "meses_ciclo": 2,
             "ano_texto": "Año 9 de 15",
             "estado": "Inactivo",
             "regional": "PEI",
             "historial": [
+                70.3,
                 70.3,
                 70.3,
                 70.3,
@@ -240,8 +249,8 @@
             "anos_contrato": 5.0,
             "fecha_inicio": "2022-11-28",
             "fecha_fin": "2027-11-27",
-            "consumo_2026": 3.6,
-            "meses_ciclo": 9,
+            "consumo_2026": 3.9,
+            "meses_ciclo": 10,
             "ano_texto": "Año 4 de 5",
             "estado": "Normal",
             "regional": "MED",
@@ -255,7 +264,8 @@
                 365.8,
                 365.9,
                 365.9,
-                366.1
+                366.1,
+                366.4
             ]
         },
         {
@@ -267,8 +277,8 @@
             "anos_contrato": 5.0,
             "fecha_inicio": "2020-12-18",
             "fecha_fin": "2025-12-17",
-            "consumo_2026": 18.0,
-            "meses_ciclo": 9,
+            "consumo_2026": 18.1,
+            "meses_ciclo": 10,
             "ano_texto": "Año 6 de 5 (Vencido)",
             "estado": "Normal",
             "regional": "PEI",
@@ -282,7 +292,8 @@
                 54.0,
                 68.7,
                 68.7,
-                69.3
+                69.3,
+                69.4
             ]
         },
         {
@@ -295,7 +306,7 @@
             "fecha_inicio": "2020-06-18",
             "fecha_fin": "2029-06-17",
             "consumo_2026": 0.0,
-            "meses_ciclo": 4,
+            "meses_ciclo": 5,
             "ano_texto": "Año 7 de 10",
             "estado": "Inactivo",
             "regional": "BQL",
@@ -304,6 +315,7 @@
                 716.6,
                 742.7,
                 746.1,
+                747.2,
                 747.2,
                 747.2,
                 747.2,
@@ -321,10 +333,10 @@
             "anos_contrato": 15.0,
             "fecha_inicio": "2020-10-24",
             "fecha_fin": "2035-10-23",
-            "consumo_2026": 182.3,
-            "meses_ciclo": 9,
-            "ano_texto": "Año 6 de 15",
-            "estado": "Alerta",
+            "consumo_2026": 16.0,
+            "meses_ciclo": 1,
+            "ano_texto": "Año 7 de 15",
+            "estado": "Normal",
             "regional": "IBG",
             "historial": [
                 1625.3,
@@ -336,7 +348,8 @@
                 1762.5,
                 1771.8,
                 1793.3,
-                1807.6
+                1807.6,
+                1823.6
             ]
         },
         {
@@ -349,7 +362,7 @@
             "fecha_inicio": "2023-05-15",
             "fecha_fin": "2028-05-14",
             "consumo_2026": 0.0,
-            "meses_ciclo": 5,
+            "meses_ciclo": 6,
             "ano_texto": "Año 4 de 5",
             "estado": "Inactivo",
             "regional": "MED",
@@ -363,7 +376,8 @@
                 338.0,
                 338.0,
                 338.0,
-                338.0
+                338.0,
+                337.9
             ]
         },
         {
@@ -375,10 +389,10 @@
             "anos_contrato": 15.0,
             "fecha_inicio": "2023-10-01",
             "fecha_fin": "2038-09-30",
-            "consumo_2026": 0.0,
+            "consumo_2026": 5.7,
             "meses_ciclo": 1,
             "ano_texto": "Año 4 de 15",
-            "estado": "Inactivo",
+            "estado": "Normal",
             "regional": "BQL",
             "historial": [
                 422.0,
@@ -390,7 +404,8 @@
                 970.5,
                 971.3,
                 971.3,
-                971.3
+                971.3,
+                977.0
             ]
         },
         {
@@ -402,10 +417,10 @@
             "anos_contrato": 5.0,
             "fecha_inicio": "2022-11-01",
             "fecha_fin": "2027-10-31",
-            "consumo_2026": 3.2,
-            "meses_ciclo": 9,
-            "ano_texto": "Año 4 de 5",
-            "estado": "Normal",
+            "consumo_2026": 0.0,
+            "meses_ciclo": 1,
+            "ano_texto": "Año 5 de 5",
+            "estado": "Inactivo",
             "regional": "BOG",
             "historial": [
                 52.6,
@@ -417,7 +432,8 @@
                 55.8,
                 55.8,
                 55.8,
-                55.8
+                55.8,
+                0.0
             ]
         },
         {
@@ -429,8 +445,8 @@
             "anos_contrato": 10.0,
             "fecha_inicio": "2018-04-20",
             "fecha_fin": "2028-04-19",
-            "consumo_2026": 13.1,
-            "meses_ciclo": 6,
+            "consumo_2026": 13.3,
+            "meses_ciclo": 7,
             "ano_texto": "Año 9 de 10",
             "estado": "Normal",
             "regional": "CAL",
@@ -444,7 +460,8 @@
                 153.1,
                 164.5,
                 164.6,
-                166.1
+                166.1,
+                166.3
             ]
         },
         {
@@ -456,10 +473,10 @@
             "anos_contrato": 15.0,
             "fecha_inicio": "2023-11-23",
             "fecha_fin": "1938-11-22",
-            "consumo_2026": 0.0,
-            "meses_ciclo": 9,
+            "consumo_2026": 2.8,
+            "meses_ciclo": 10,
             "ano_texto": "Año 3 de 15",
-            "estado": "Inactivo",
+            "estado": "Normal",
             "regional": "MED",
             "historial": [
                 45.0,
@@ -471,7 +488,8 @@
                 0.0,
                 0.0,
                 0.0,
-                0.0
+                0.0,
+                47.8
             ]
         },
         {
@@ -484,7 +502,7 @@
             "fecha_inicio": "2019-09-09",
             "fecha_fin": "2024-09-08",
             "consumo_2026": 0.0,
-            "meses_ciclo": 1,
+            "meses_ciclo": 2,
             "ano_texto": "Año 8 de 10 (Vencido)",
             "estado": "Inactivo",
             "regional": "BQL",
@@ -498,7 +516,8 @@
                 325.0,
                 325.0,
                 325.0,
-                325.0
+                325.0,
+                324.9
             ]
         },
         {
@@ -510,8 +529,8 @@
             "anos_contrato": 10.0,
             "fecha_inicio": "2017-09-01",
             "fecha_fin": "2027-08-31",
-            "consumo_2026": 0.2,
-            "meses_ciclo": 1,
+            "consumo_2026": 0.3,
+            "meses_ciclo": 2,
             "ano_texto": "Año 10 de 10",
             "estado": "Normal",
             "regional": "CAL",
@@ -525,7 +544,8 @@
                 126.9,
                 127.9,
                 130.0,
-                130.2
+                130.2,
+                130.3
             ]
         },
         {
@@ -537,8 +557,8 @@
             "anos_contrato": 10.0,
             "fecha_inicio": "2017-12-01",
             "fecha_fin": "2027-11-30",
-            "consumo_2026": 11.9,
-            "meses_ciclo": 9,
+            "consumo_2026": 12.5,
+            "meses_ciclo": 10,
             "ano_texto": "Año 9 de 10",
             "estado": "Normal",
             "regional": "CAL",
@@ -552,7 +572,8 @@
                 115.4,
                 116.0,
                 116.4,
-                123.7
+                123.7,
+                124.3
             ]
         },
         {
@@ -564,8 +585,8 @@
             "anos_contrato": 6.0,
             "fecha_inicio": "2018-11-15",
             "fecha_fin": "2024-11-14",
-            "consumo_2026": 14.3,
-            "meses_ciclo": 9,
+            "consumo_2026": 16.7,
+            "meses_ciclo": 10,
             "ano_texto": "Año 8 de 6 (Vencido)",
             "estado": "Normal",
             "regional": "BOG",
@@ -579,7 +600,8 @@
                 91.6,
                 91.6,
                 91.6,
-                101.8
+                101.8,
+                104.2
             ]
         },
         {
@@ -592,11 +614,12 @@
             "fecha_inicio": "2022-12-15",
             "fecha_fin": "2027-12-14",
             "consumo_2026": 0.0,
-            "meses_ciclo": 9,
+            "meses_ciclo": 10,
             "ano_texto": "Año 4 de 5",
             "estado": "Inactivo",
             "regional": "BQL",
             "historial": [
+                156.2,
                 156.2,
                 156.2,
                 156.2,
@@ -618,8 +641,8 @@
             "anos_contrato": 5.0,
             "fecha_inicio": "2021-09-21",
             "fecha_fin": "2026-09-20",
-            "consumo_2026": 0.2,
-            "meses_ciclo": 1,
+            "consumo_2026": 0.4,
+            "meses_ciclo": 2,
             "ano_texto": "Año 6 de 5 (Vencido)",
             "estado": "Normal",
             "regional": "MED",
@@ -633,7 +656,8 @@
                 79.2,
                 79.2,
                 79.6,
-                79.8
+                79.8,
+                80.0
             ]
         },
         {
@@ -646,7 +670,7 @@
             "fecha_inicio": "2019-07-24",
             "fecha_fin": "2029-08-31",
             "consumo_2026": 0.0,
-            "meses_ciclo": 3,
+            "meses_ciclo": 4,
             "ano_texto": "Año 8 de 5",
             "estado": "Inactivo",
             "regional": "BQL",
@@ -655,6 +679,7 @@
                 441.3,
                 445.8,
                 446.4,
+                475.2,
                 475.2,
                 475.2,
                 475.2,
@@ -672,8 +697,8 @@
             "anos_contrato": 10.0,
             "fecha_inicio": "2019-01-09",
             "fecha_fin": "2028-01-08",
-            "consumo_2026": 18.6,
-            "meses_ciclo": 9,
+            "consumo_2026": 27.0,
+            "meses_ciclo": 10,
             "ano_texto": "Año 8 de 10",
             "estado": "Normal",
             "regional": "BQL",
@@ -687,7 +712,8 @@
                 177.3,
                 177.3,
                 177.5,
-                177.5
+                177.5,
+                185.9
             ]
         },
         {
@@ -699,8 +725,8 @@
             "anos_contrato": 15.0,
             "fecha_inicio": "2021-11-16",
             "fecha_fin": "2036-11-15",
-            "consumo_2026": 6.2,
-            "meses_ciclo": 9,
+            "consumo_2026": 6.4,
+            "meses_ciclo": 10,
             "ano_texto": "Año 5 de 15",
             "estado": "Normal",
             "regional": "IBG",
@@ -714,7 +740,8 @@
                 78.3,
                 78.3,
                 78.3,
-                78.7
+                78.7,
+                78.9
             ]
         },
         {
@@ -726,8 +753,8 @@
             "anos_contrato": 9.0,
             "fecha_inicio": "2018-12-13",
             "fecha_fin": "2027-12-12",
-            "consumo_2026": 18.6,
-            "meses_ciclo": 9,
+            "consumo_2026": 18.7,
+            "meses_ciclo": 10,
             "ano_texto": "Año 8 de 9",
             "estado": "Normal",
             "regional": "BOG",
@@ -741,7 +768,8 @@
                 70.4,
                 70.4,
                 70.6,
-                70.7
+                70.7,
+                70.8
             ]
         },
         {
@@ -754,7 +782,7 @@
             "fecha_inicio": "2021-02-15",
             "fecha_fin": "2036-02-14",
             "consumo_2026": 7.6,
-            "meses_ciclo": 8,
+            "meses_ciclo": 9,
             "ano_texto": "Año 6 de 15",
             "estado": "Normal",
             "regional": "BOG",
@@ -768,6 +796,7 @@
                 88.4,
                 89.1,
                 89.4,
+                92.6,
                 92.6
             ]
         },
@@ -780,8 +809,8 @@
             "anos_contrato": 10.0,
             "fecha_inicio": "2018-03-05",
             "fecha_fin": "2028-03-04",
-            "consumo_2026": 56.7,
-            "meses_ciclo": 7,
+            "consumo_2026": 56.8,
+            "meses_ciclo": 8,
             "ano_texto": "Año 9 de 10",
             "estado": "Normal",
             "regional": "PEI",
@@ -795,7 +824,8 @@
                 345.8,
                 382.1,
                 382.2,
-                395.0
+                395.0,
+                395.1
             ]
         },
         {
@@ -808,11 +838,12 @@
             "fecha_inicio": "2020-02-19",
             "fecha_fin": "2029-02-18",
             "consumo_2026": 0.0,
-            "meses_ciclo": 8,
+            "meses_ciclo": 9,
             "ano_texto": "Año 7 de 10",
             "estado": "Inactivo",
             "regional": "BQL",
             "historial": [
+                2636.7,
                 2636.7,
                 2636.7,
                 2636.7,
@@ -834,10 +865,10 @@
             "anos_contrato": 15.0,
             "fecha_inicio": "2023-10-01",
             "fecha_fin": "2038-09-30",
-            "consumo_2026": 0.0,
+            "consumo_2026": 0.6,
             "meses_ciclo": 1,
             "ano_texto": "Año 4 de 15",
-            "estado": "Inactivo",
+            "estado": "Normal",
             "regional": "BQL",
             "historial": [
                 92.3,
@@ -849,7 +880,8 @@
                 142.5,
                 146.6,
                 147.7,
-                148.3
+                148.3,
+                148.9
             ]
         },
         {
@@ -862,7 +894,7 @@
             "fecha_inicio": "2018-12-06",
             "fecha_fin": "2028-12-05",
             "consumo_2026": 60.4,
-            "meses_ciclo": 9,
+            "meses_ciclo": 10,
             "ano_texto": "Año 8 de 10",
             "estado": "Normal",
             "regional": "BQL",
@@ -874,6 +906,7 @@
                 582.2,
                 582.2,
                 582.2,
+                626.1,
                 626.1,
                 626.1,
                 626.1
@@ -889,7 +922,7 @@
             "fecha_inicio": "2021-04-21",
             "fecha_fin": "2036-04-20",
             "consumo_2026": 0.3,
-            "meses_ciclo": 6,
+            "meses_ciclo": 7,
             "ano_texto": "Año 6 de 15",
             "estado": "Normal",
             "regional": "BOG",
@@ -901,6 +934,7 @@
                 12.1,
                 12.1,
                 12.1,
+                12.2,
                 12.2,
                 12.2,
                 12.2
@@ -915,8 +949,8 @@
             "anos_contrato": 10.0,
             "fecha_inicio": "2018-03-21",
             "fecha_fin": "2028-03-20",
-            "consumo_2026": 14.4,
-            "meses_ciclo": 7,
+            "consumo_2026": 14.6,
+            "meses_ciclo": 8,
             "ano_texto": "Año 9 de 10",
             "estado": "Normal",
             "regional": "BOG",
@@ -930,7 +964,8 @@
                 1194.3,
                 1194.4,
                 1195.8,
-                1196.1
+                1196.1,
+                1196.3
             ]
         },
         {
@@ -942,8 +977,8 @@
             "anos_contrato": 10.0,
             "fecha_inicio": "2017-09-15",
             "fecha_fin": "2024-09-14",
-            "consumo_2026": 0.2,
-            "meses_ciclo": 1,
+            "consumo_2026": 1.2,
+            "meses_ciclo": 2,
             "ano_texto": "Año 10 de 10 (Vencido)",
             "estado": "Normal",
             "regional": "MED",
@@ -957,7 +992,8 @@
                 624.5,
                 625.1,
                 625.9,
-                626.1
+                626.1,
+                627.1
             ]
         },
         {
@@ -970,11 +1006,12 @@
             "fecha_inicio": "2023-05-18",
             "fecha_fin": "2033-05-17",
             "consumo_2026": 0.0,
-            "meses_ciclo": 5,
+            "meses_ciclo": 6,
             "ano_texto": "Año 4 de 10",
             "estado": "Inactivo",
             "regional": "BQL",
             "historial": [
+                6476.4,
                 6476.4,
                 6476.4,
                 6476.4,
@@ -996,10 +1033,10 @@
             "anos_contrato": 15.0,
             "fecha_inicio": "2023-10-01",
             "fecha_fin": "2038-09-30",
-            "consumo_2026": 0.0,
+            "consumo_2026": 1.6,
             "meses_ciclo": 1,
             "ano_texto": "Año 4 de 15",
-            "estado": "Inactivo",
+            "estado": "Normal",
             "regional": "BQL",
             "historial": [
                 90.6,
@@ -1011,7 +1048,8 @@
                 140.8,
                 144.9,
                 145.6,
-                145.6
+                145.6,
+                147.2
             ]
         },
         {
@@ -1024,7 +1062,7 @@
             "fecha_inicio": "2021-09-01",
             "fecha_fin": "2026-08-31",
             "consumo_2026": 1.7,
-            "meses_ciclo": 1,
+            "meses_ciclo": 2,
             "ano_texto": "Año 6 de 5 (Vencido)",
             "estado": "Normal",
             "regional": "CAL",
@@ -1038,6 +1076,7 @@
                 38.5,
                 39.6,
                 42.7,
+                44.4,
                 44.4
             ]
         },
@@ -1050,8 +1089,8 @@
             "anos_contrato": 6.0,
             "fecha_inicio": "2020-04-26",
             "fecha_fin": "2025-04-25",
-            "consumo_2026": 4.6,
-            "meses_ciclo": 6,
+            "consumo_2026": 7.2,
+            "meses_ciclo": 7,
             "ano_texto": "Año 7 de 6 (Vencido)",
             "estado": "Normal",
             "regional": "MED",
@@ -1065,7 +1104,8 @@
                 221.1,
                 221.4,
                 221.6,
-                221.7
+                221.7,
+                224.3
             ]
         },
         {
@@ -1077,8 +1117,8 @@
             "anos_contrato": 5.0,
             "fecha_inicio": "2022-11-28",
             "fecha_fin": "2027-11-27",
-            "consumo_2026": 2.5,
-            "meses_ciclo": 9,
+            "consumo_2026": 2.8,
+            "meses_ciclo": 10,
             "ano_texto": "Año 4 de 5",
             "estado": "Normal",
             "regional": "MED",
@@ -1092,7 +1132,8 @@
                 812.0,
                 812.3,
                 812.3,
-                812.5
+                812.5,
+                812.8
             ]
         },
         {
@@ -1104,8 +1145,8 @@
             "anos_contrato": 5.0,
             "fecha_inicio": "2022-04-13",
             "fecha_fin": "2027-04-12",
-            "consumo_2026": 9.4,
-            "meses_ciclo": 6,
+            "consumo_2026": 9.7,
+            "meses_ciclo": 7,
             "ano_texto": "Año 5 de 5",
             "estado": "Normal",
             "regional": "CAL",
@@ -1119,7 +1160,8 @@
                 41.9,
                 43.9,
                 49.4,
-                49.5
+                49.5,
+                49.8
             ]
         },
         {
@@ -1132,8 +1174,8 @@
             "fecha_inicio": "2018-11-01",
             "fecha_fin": "2028-10-31",
             "consumo_2026": 0.0,
-            "meses_ciclo": 9,
-            "ano_texto": "Año 8 de 10",
+            "meses_ciclo": 1,
+            "ano_texto": "Año 9 de 10",
             "estado": "Inactivo",
             "regional": "BQL",
             "historial": [
@@ -1146,7 +1188,8 @@
                 431.4,
                 431.4,
                 431.4,
-                431.4
+                431.4,
+                343.1
             ]
         },
         {
@@ -1159,7 +1202,7 @@
             "fecha_inicio": "2020-09-24",
             "fecha_fin": "2025-09-23",
             "consumo_2026": 0.6,
-            "meses_ciclo": 1,
+            "meses_ciclo": 2,
             "ano_texto": "Año 7 de 5 (Vencido)",
             "estado": "Normal",
             "regional": "MED",
@@ -1173,6 +1216,7 @@
                 71.9,
                 71.9,
                 71.9,
+                72.5,
                 72.5
             ]
         },
@@ -1185,8 +1229,8 @@
             "anos_contrato": 7.0,
             "fecha_inicio": "2018-12-13",
             "fecha_fin": "2025-12-12",
-            "consumo_2026": 39.5,
-            "meses_ciclo": 9,
+            "consumo_2026": 45.0,
+            "meses_ciclo": 10,
             "ano_texto": "Año 8 de 7 (Vencido)",
             "estado": "Normal",
             "regional": "BQL",
@@ -1200,7 +1244,8 @@
                 896.5,
                 908.0,
                 908.8,
-                909.6
+                909.6,
+                915.1
             ]
         },
         {
@@ -1213,7 +1258,7 @@
             "fecha_inicio": "2017-09-01",
             "fecha_fin": "2027-08-31",
             "consumo_2026": 0.4,
-            "meses_ciclo": 1,
+            "meses_ciclo": 2,
             "ano_texto": "Año 10 de 10",
             "estado": "Normal",
             "regional": "CAL",
@@ -1227,6 +1272,7 @@
                 101.3,
                 102.0,
                 104.0,
+                104.4,
                 104.4
             ]
         },
@@ -1240,7 +1286,7 @@
             "fecha_inicio": "2018-02-20",
             "fecha_fin": "2028-02-19",
             "consumo_2026": 1.8,
-            "meses_ciclo": 8,
+            "meses_ciclo": 9,
             "ano_texto": "Año 9 de 10",
             "estado": "Normal",
             "regional": "MED",
@@ -1249,6 +1295,7 @@
                 171.9,
                 172.4,
                 172.5,
+                173.7,
                 173.7,
                 173.7,
                 173.7,
@@ -1267,11 +1314,12 @@
             "fecha_inicio": "2020-11-27",
             "fecha_fin": "2030-11-26",
             "consumo_2026": 0.0,
-            "meses_ciclo": 9,
+            "meses_ciclo": 10,
             "ano_texto": "Año 6 de 10",
             "estado": "Inactivo",
             "regional": "BQL",
             "historial": [
+                251.5,
                 251.5,
                 251.5,
                 251.5,
@@ -1293,8 +1341,8 @@
             "anos_contrato": 15.0,
             "fecha_inicio": "2022-01-21",
             "fecha_fin": "2037-01-20",
-            "consumo_2026": 48.1,
-            "meses_ciclo": 9,
+            "consumo_2026": 53.5,
+            "meses_ciclo": 10,
             "ano_texto": "Año 5 de 15",
             "estado": "Normal",
             "regional": "BQL",
@@ -1308,7 +1356,8 @@
                 671.7,
                 671.7,
                 671.7,
-                693.4
+                693.4,
+                698.8
             ]
         },
         {
@@ -1320,8 +1369,8 @@
             "anos_contrato": 15.0,
             "fecha_inicio": "2022-01-21",
             "fecha_fin": "2037-01-20",
-            "consumo_2026": 40.6,
-            "meses_ciclo": 9,
+            "consumo_2026": 48.9,
+            "meses_ciclo": 10,
             "ano_texto": "Año 5 de 15",
             "estado": "Normal",
             "regional": "BQL",
@@ -1335,7 +1384,8 @@
                 676.3,
                 676.4,
                 681.6,
-                689.6
+                689.6,
+                697.9
             ]
         },
         {
@@ -1347,8 +1397,8 @@
             "anos_contrato": 5.0,
             "fecha_inicio": "2022-09-09",
             "fecha_fin": "2027-09-08",
-            "consumo_2026": 7.6,
-            "meses_ciclo": 1,
+            "consumo_2026": 8.9,
+            "meses_ciclo": 2,
             "ano_texto": "Año 5 de 5",
             "estado": "Normal",
             "regional": "BOG",
@@ -1362,7 +1412,8 @@
                 2310.9,
                 2311.1,
                 2311.4,
-                2319.0
+                2319.0,
+                2320.3
             ]
         },
         {
@@ -1375,7 +1426,7 @@
             "fecha_inicio": "N/A",
             "fecha_fin": "N/A",
             "consumo_2026": 10.2,
-            "meses_ciclo": 9,
+            "meses_ciclo": 10,
             "ano_texto": "Sin vigencia",
             "estado": "Normal",
             "regional": "BOG",
@@ -1387,6 +1438,7 @@
                 76.5,
                 77.1,
                 82.6,
+                83.7,
                 83.7,
                 83.7,
                 83.7
@@ -1402,7 +1454,7 @@
             "fecha_inicio": "2017-09-18",
             "fecha_fin": "2027-09-17",
             "consumo_2026": 0.0,
-            "meses_ciclo": 1,
+            "meses_ciclo": 2,
             "ano_texto": "Año 10 de 10",
             "estado": "Inactivo",
             "regional": "CAL",
@@ -1412,6 +1464,7 @@
                 721.4,
                 732.5,
                 759.4,
+                760.1,
                 760.1,
                 760.1,
                 760.1,
@@ -1428,8 +1481,8 @@
             "anos_contrato": 10.0,
             "fecha_inicio": "2023-06-14",
             "fecha_fin": "2033-06-13",
-            "consumo_2026": 50.0,
-            "meses_ciclo": 4,
+            "consumo_2026": 51.7,
+            "meses_ciclo": 5,
             "ano_texto": "Año 4 de 10",
             "estado": "Normal",
             "regional": "BOG",
@@ -1443,7 +1496,8 @@
                 167.8,
                 172.3,
                 174.3,
-                185.3
+                185.3,
+                187.0
             ]
         },
         {
@@ -1455,8 +1509,8 @@
             "anos_contrato": 5.0,
             "fecha_inicio": "2022-07-16",
             "fecha_fin": "2027-07-15",
-            "consumo_2026": 23.5,
-            "meses_ciclo": 3,
+            "consumo_2026": 27.3,
+            "meses_ciclo": 4,
             "ano_texto": "Año 5 de 5",
             "estado": "Normal",
             "regional": "BQL",
@@ -1470,7 +1524,8 @@
                 1788.1,
                 1797.4,
                 1807.2,
-                1811.6
+                1811.6,
+                1815.4
             ]
         },
         {
@@ -1482,8 +1537,8 @@
             "anos_contrato": 10.0,
             "fecha_inicio": "2017-12-01",
             "fecha_fin": "2027-12-01",
-            "consumo_2026": 6.5,
-            "meses_ciclo": 9,
+            "consumo_2026": 7.1,
+            "meses_ciclo": 10,
             "ano_texto": "Año 9 de 10",
             "estado": "Normal",
             "regional": "CAL",
@@ -1497,7 +1552,8 @@
                 124.4,
                 125.0,
                 116.4,
-                127.5
+                127.5,
+                128.1
             ]
         },
         {
@@ -1510,11 +1566,12 @@
             "fecha_inicio": "2021-02-13",
             "fecha_fin": "2026-02-12",
             "consumo_2026": 0.0,
-            "meses_ciclo": 8,
+            "meses_ciclo": 9,
             "ano_texto": "Año 6 de 5 (Vencido)",
             "estado": "Inactivo",
             "regional": "BQL",
             "historial": [
+                546.9,
                 546.9,
                 546.9,
                 546.9,
@@ -1536,8 +1593,8 @@
             "anos_contrato": 10.0,
             "fecha_inicio": "2021-06-18",
             "fecha_fin": "2031-06-17",
-            "consumo_2026": 12.9,
-            "meses_ciclo": 4,
+            "consumo_2026": 13.7,
+            "meses_ciclo": 5,
             "ano_texto": "Año 6 de 10",
             "estado": "Normal",
             "regional": "BOG",
@@ -1551,7 +1608,8 @@
                 144.1,
                 147.1,
                 155.1,
-                156.7
+                156.7,
+                157.5
             ]
         },
         {
@@ -1564,11 +1622,12 @@
             "fecha_inicio": "2022-12-25",
             "fecha_fin": "2032-12-24",
             "consumo_2026": 0.0,
-            "meses_ciclo": 9,
+            "meses_ciclo": 10,
             "ano_texto": "Año 4 de 10",
             "estado": "Inactivo",
             "regional": "MED",
             "historial": [
+                88.7,
                 88.7,
                 88.7,
                 88.7,
@@ -1591,7 +1650,7 @@
             "fecha_inicio": "2020-06-18",
             "fecha_fin": "2029-06-17",
             "consumo_2026": 0.0,
-            "meses_ciclo": 4,
+            "meses_ciclo": 5,
             "ano_texto": "Año 7 de 10",
             "estado": "Inactivo",
             "regional": "BQL",
@@ -1600,6 +1659,7 @@
                 693.6,
                 715.0,
                 718.4,
+                719.4,
                 719.4,
                 719.4,
                 719.4,
@@ -1618,7 +1678,7 @@
             "fecha_inicio": "2021-02-17",
             "fecha_fin": "2026-02-16",
             "consumo_2026": 0.0,
-            "meses_ciclo": 8,
+            "meses_ciclo": 9,
             "ano_texto": "Año 6 de 5 (Vencido)",
             "estado": "Inactivo",
             "regional": "BQL",
@@ -1632,7 +1692,8 @@
                 7561.6,
                 7561.6,
                 7561.6,
-                7561.6
+                7561.6,
+                7561.3
             ]
         }
     ]
